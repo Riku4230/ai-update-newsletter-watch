@@ -1,40 +1,6 @@
 {
-  "checkedAt": "2026-12-16T08:45:24.302Z",
+  "checkedAt": "2026-12-16T19:08:37.088Z",
   "events": [
-    {
-      "sourceId": "openai-codex-github",
-      "sourceName": "OpenAI Codex GitHub Releases",
-      "type": "github_releases",
-      "title": "openai/codex 0.180.0-alpha.2",
-      "version": "rust-v0.180.0-alpha.2",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2",
-      "tags": [
-        "coding-agent",
-        "codex",
-        "github"
-      ],
-      "previousVersion": "rust-v0.179.0-alpha.4",
-      "publishedAt": "2026-12-16T04:53:59Z",
-      "detectedAt": "2026-12-16T08:45:24.302Z",
-      "summaryText": "Release 0.180.0-alpha.2"
-    },
-    {
-      "sourceId": "openai-codex-npm",
-      "sourceName": "OpenAI Codex npm",
-      "type": "npm",
-      "title": "@openai/codex 0.178.0",
-      "version": "0.178.0",
-      "url": "https://www.npmjs.com/package/@openai%2fcodex/v/0.178.0",
-      "tags": [
-        "coding-agent",
-        "codex",
-        "npm"
-      ],
-      "previousVersion": "0.177.4",
-      "publishedAt": "2026-12-15T22:19:09.151Z",
-      "detectedAt": "2026-12-16T08:45:24.302Z",
-      "summaryText": "Codex CLI is a coding agent from OpenAI that runs locally on your computer."
-    },
     {
       "sourceId": "openai-codex-official-changelog",
       "sourceName": "OpenAI Codex Official Changelog",
@@ -50,7 +16,7 @@
       ],
       "previousVersion": null,
       "publishedAt": null,
-      "detectedAt": "2026-12-16T08:45:24.302Z",
+      "detectedAt": "2026-12-16T19:08:37.088Z",
       "summaryText": "ChatGPT &amp; Codex changelog | ChatGPT Learn For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio &amp; voice Build speech and realtime..."
     },
     {
@@ -67,7 +33,7 @@
       ],
       "previousVersion": null,
       "publishedAt": null,
-      "detectedAt": "2026-12-16T08:45:24.302Z",
+      "detectedAt": "2026-12-16T19:08:37.088Z",
       "summaryText": "Claude Code changelog - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Skip to main content Assistant Responses are generated using AI and may contain mistakes. Claude Code Docs home page English Search... ⌘ K Ask Assistant ⌘ I Claude Developer Platform Open Claude Code Open Claude Code Search... Navigation Getting started Claude Code changelog Getting started Build with Cla..."
     },
     {
@@ -84,24 +50,24 @@
       ],
       "previousVersion": null,
       "publishedAt": null,
-      "detectedAt": "2026-12-16T08:45:24.302Z",
+      "detectedAt": "2026-12-16T19:08:37.088Z",
       "summaryText": "claude-code/CHANGELOG.md at main · anthropics/claude-code · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build &amp; Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prev..."
     },
     {
       "sourceId": "claude-code-npm",
       "sourceName": "Claude Code npm",
       "type": "npm",
-      "title": "@anthropic-ai/claude-code 2.1.348",
-      "version": "2.1.348",
-      "url": "https://www.npmjs.com/package/@anthropic-ai%2fclaude-code/v/2.1.348",
+      "title": "@anthropic-ai/claude-code 2.1.349",
+      "version": "2.1.349",
+      "url": "https://www.npmjs.com/package/@anthropic-ai%2fclaude-code/v/2.1.349",
       "tags": [
         "coding-agent",
         "claude-code",
         "npm"
       ],
-      "previousVersion": "2.1.347",
-      "publishedAt": "2026-12-15T17:10:04.356Z",
-      "detectedAt": "2026-12-16T08:45:24.302Z",
+      "previousVersion": "2.1.348",
+      "publishedAt": "2026-12-16T15:17:50.010Z",
+      "detectedAt": "2026-12-16T19:08:37.088Z",
       "summaryText": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you."
     },
     {
@@ -118,7 +84,7 @@
       ],
       "previousVersion": null,
       "publishedAt": null,
-      "detectedAt": "2026-12-16T08:45:24.302Z",
+      "detectedAt": "2026-12-16T19:08:37.088Z",
       "summaryText": "Release notes - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live info): https://gemini-api-docs-mcp.dev &gt; - Coding agent skills &amp; setup guide: https://aistudio.google.com/docs/coding-agents.md &gt; - Step-by-step agent setup instructions: https://aistudio.google.com/docs/agent-setup-prompt.md # Release notes This page documents updates to the Gemini API. ## Decembe..."
     },
     {
@@ -135,7 +101,7 @@
       ],
       "previousVersion": null,
       "publishedAt": null,
-      "detectedAt": "2026-12-16T08:45:24.302Z",
+      "detectedAt": "2026-12-16T19:08:37.088Z",
       "summaryText": "Vertex AI release notes &nbsp;|&nbsp; Generative AI on Vertex AI &nbsp;|&nbsp; Google Cloud Documentation Skip to main content Documentation close Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as code ..."
     },
     {
@@ -152,42 +118,8 @@
       ],
       "previousVersion": null,
       "publishedAt": null,
-      "detectedAt": "2026-12-16T08:45:24.302Z",
+      "detectedAt": "2026-12-16T19:08:37.088Z",
       "summaryText": "Gemini Code Assist release notes &nbsp;|&nbsp; Gemini for Google Cloud &nbsp;|&nbsp; Google Cloud Documentation Skip to main content Documentation close Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as..."
-    },
-    {
-      "sourceId": "gemini-cli-github",
-      "sourceName": "Gemini CLI GitHub Releases",
-      "type": "github_releases",
-      "title": "google-gemini/gemini-cli Release v0.76.0-nightly.20261216.g92fd5619b",
-      "version": "v0.76.0-nightly.20261216.g92fd5619b",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261216.g92fd5619b",
-      "tags": [
-        "coding-agent",
-        "google",
-        "github"
-      ],
-      "previousVersion": "v0.75.0-nightly.20261215.ga637190d5",
-      "publishedAt": "2026-12-16T01:12:04Z",
-      "detectedAt": "2026-12-16T08:45:24.302Z",
-      "summaryText": "## What's Changed * Changelog for v0.75.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30852 * Changelog for v0.74.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30853 * chore(release): bump version to 0.76.0-nightly.20261215.ga637190d5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30854 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261215.ga637190d5...v0.76..."
-    },
-    {
-      "sourceId": "qwen-code-github",
-      "sourceName": "Qwen Code GitHub Releases",
-      "type": "github_releases",
-      "title": "QwenLM/qwen-code Release v0.30.3",
-      "version": "v0.30.3",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3",
-      "tags": [
-        "coding-agent",
-        "qwen",
-        "github"
-      ],
-      "previousVersion": "v0.30.2",
-      "publishedAt": "2026-12-15T19:20:46Z",
-      "detectedAt": "2026-12-16T08:45:24.302Z",
-      "summaryText": "<!-- qwen-release-notes:v2 --> ## Highlights - Session PR detail cards gain Update branch and Dismiss requested changes actions, plus single-PR refresh in the conversation header PR entry. ([#20346](https://github.com/QwenLM/qwen-code/pull/20346)) - Sessions auto-compact once and retry the pending request when a provider rejects repetitive tool calls, even below the normal token threshold. ([#20686](https://github.com/QwenLM/qwen-code/pull/20686)) - ACP reports hook system messages as separat..."
     }
   ],
   "errors": []
