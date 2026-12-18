@@ -1,39 +1,22 @@
 {
-  "checkedAt": "2026-12-18T01:36:48.478Z",
+  "checkedAt": "2026-12-18T07:08:07.584Z",
   "events": [
     {
       "sourceId": "openai-codex-github",
       "sourceName": "OpenAI Codex GitHub Releases",
       "type": "github_releases",
-      "title": "openai/codex 0.179.0",
-      "version": "rust-v0.179.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "title": "openai/codex 0.180.0-alpha.5",
+      "version": "rust-v0.180.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
       "tags": [
         "coding-agent",
         "codex",
         "github"
       ],
-      "previousVersion": "rust-v0.180.0-alpha.3",
-      "publishedAt": "2026-12-17T22:51:58Z",
-      "detectedAt": "2026-12-18T01:36:48.478Z",
-      "summaryText": "## New Features - Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006) - Use Vim-style motions to copy transcript text and press `Enter` to open links in select mode. (#67780, #67667) - Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029) - Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294) - Expand..."
-    },
-    {
-      "sourceId": "openai-codex-npm",
-      "sourceName": "OpenAI Codex npm",
-      "type": "npm",
-      "title": "@openai/codex 0.179.0",
-      "version": "0.179.0",
-      "url": "https://www.npmjs.com/package/@openai%2fcodex/v/0.179.0",
-      "tags": [
-        "coding-agent",
-        "codex",
-        "npm"
-      ],
-      "previousVersion": "0.178.0",
-      "publishedAt": "2026-12-17T23:07:06.769Z",
-      "detectedAt": "2026-12-18T01:36:48.478Z",
-      "summaryText": "Codex CLI is a coding agent from OpenAI that runs locally on your computer."
+      "previousVersion": "rust-v0.179.0",
+      "publishedAt": "2026-12-18T04:19:12Z",
+      "detectedAt": "2026-12-18T07:08:07.584Z",
+      "summaryText": "Release 0.180.0-alpha.5"
     },
     {
       "sourceId": "openai-codex-official-changelog",
@@ -50,7 +33,7 @@
       ],
       "previousVersion": null,
       "publishedAt": null,
-      "detectedAt": "2026-12-18T01:36:48.478Z",
+      "detectedAt": "2026-12-18T07:08:07.584Z",
       "summaryText": "ChatGPT &amp; Codex changelog | ChatGPT Learn For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio &amp; voice Build speech and realtime..."
     },
     {
@@ -67,7 +50,7 @@
       ],
       "previousVersion": null,
       "publishedAt": null,
-      "detectedAt": "2026-12-18T01:36:48.478Z",
+      "detectedAt": "2026-12-18T07:08:07.584Z",
       "summaryText": "Claude Code changelog - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Skip to main content Assistant Responses are generated using AI and may contain mistakes. Claude Code Docs home page English Search... ⌘ K Ask Assistant ⌘ I Claude Developer Platform Open Claude Code Open Claude Code Search... Navigation Getting started Claude Code changelog Getting started Build with Cla..."
     },
     {
@@ -84,7 +67,7 @@
       ],
       "previousVersion": null,
       "publishedAt": null,
-      "detectedAt": "2026-12-18T01:36:48.478Z",
+      "detectedAt": "2026-12-18T07:08:07.584Z",
       "summaryText": "claude-code/CHANGELOG.md at main · anthropics/claude-code · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build &amp; Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prev..."
     },
     {
@@ -101,7 +84,7 @@
       ],
       "previousVersion": null,
       "publishedAt": null,
-      "detectedAt": "2026-12-18T01:36:48.478Z",
+      "detectedAt": "2026-12-18T07:08:07.584Z",
       "summaryText": "Release notes - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live info): https://gemini-api-docs-mcp.dev &gt; - Coding agent skills &amp; setup guide: https://aistudio.google.com/docs/coding-agents.md &gt; - Step-by-step agent setup instructions: https://aistudio.google.com/docs/agent-setup-prompt.md # Release notes This page documents updates to the Gemini API. ## Decembe..."
     },
     {
@@ -118,7 +101,7 @@
       ],
       "previousVersion": null,
       "publishedAt": null,
-      "detectedAt": "2026-12-18T01:36:48.478Z",
+      "detectedAt": "2026-12-18T07:08:07.584Z",
       "summaryText": "Vertex AI release notes &nbsp;|&nbsp; Generative AI on Vertex AI &nbsp;|&nbsp; Google Cloud Documentation Skip to main content Documentation close Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as code ..."
     },
     {
@@ -135,25 +118,8 @@
       ],
       "previousVersion": null,
       "publishedAt": null,
-      "detectedAt": "2026-12-18T01:36:48.478Z",
+      "detectedAt": "2026-12-18T07:08:07.584Z",
       "summaryText": "Gemini Code Assist release notes &nbsp;|&nbsp; Gemini for Google Cloud &nbsp;|&nbsp; Google Cloud Documentation Skip to main content Documentation close Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as..."
-    },
-    {
-      "sourceId": "gemini-cli-github",
-      "sourceName": "Gemini CLI GitHub Releases",
-      "type": "github_releases",
-      "title": "google-gemini/gemini-cli Release v0.76.0-nightly.20261218.gd2cc59adf",
-      "version": "v0.76.0-nightly.20261218.gd2cc59adf",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf",
-      "tags": [
-        "coding-agent",
-        "google",
-        "github"
-      ],
-      "previousVersion": "v0.76.0-nightly.20261217.g34a994f4e",
-      "publishedAt": "2026-12-18T01:11:33Z",
-      "detectedAt": "2026-12-18T01:36:48.478Z",
-      "summaryText": "## What's Changed * fix(core): fail fast on MCP discovery error and separate discovery timeout by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30835 * fix(core): enforce tool output byte cap on JSON-escaped UTF-8 length by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30893 * fix(core): honor settings.json overrides for Browser Agent by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30894 * fix(cli): handle registry ports when der..."
     }
   ],
   "errors": []
