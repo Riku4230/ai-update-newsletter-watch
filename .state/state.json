@@ -1,14 +1,14 @@
 {
   "openai-codex-github": {
-    "fingerprint": "493508192",
-    "title": "openai/codex 0.181.0-alpha.1",
-    "version": "rust-v0.181.0-alpha.1",
-    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.1",
-    "publishedAt": "2026-12-22T20:43:58Z",
-    "summaryText": "Release 0.181.0-alpha.1",
+    "fingerprint": "493766602",
+    "title": "openai/codex 0.181.0-alpha.3",
+    "version": "rust-v0.181.0-alpha.3",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3",
+    "publishedAt": "2026-12-23T00:04:02Z",
+    "summaryText": "Release 0.181.0-alpha.3",
     "firstSeenAt": "2026-04-27T01:57:38.209Z",
-    "lastChangedAt": "2026-12-22T20:57:40.203Z",
-    "lastCheckedAt": "2026-12-22T20:57:40.203Z"
+    "lastChangedAt": "2026-12-23T00:56:23.524Z",
+    "lastCheckedAt": "2026-12-23T00:56:23.524Z"
   },
   "openai-codex-npm": {
     "fingerprint": "0.179.0",
@@ -19,40 +19,40 @@
     "summaryText": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
     "firstSeenAt": "2026-04-27T01:57:38.209Z",
     "lastChangedAt": "2026-12-18T01:36:48.478Z",
-    "lastCheckedAt": "2026-12-22T20:57:40.203Z"
+    "lastCheckedAt": "2026-12-23T00:56:23.524Z"
   },
   "openai-codex-official-changelog": {
-    "fingerprint": "6110cc0f1fd55bff55b601c1ce37b445cc973d7bbfd0beebcada057c4fa9d495",
+    "fingerprint": "014db8016fea868aee6987d1e49800bc7b75e3091da30211f7f50b01e462fca2",
     "title": "ChatGPT &amp; Codex changelog | ChatGPT Learn",
     "version": null,
     "url": "https://developers.openai.com/codex/changelog/",
     "publishedAt": null,
     "summaryText": "ChatGPT &amp; Codex changelog | ChatGPT Learn For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio &amp; voice Build speech and realtime...",
     "firstSeenAt": "2026-04-27T01:57:38.209Z",
-    "lastChangedAt": "2026-12-22T20:57:40.203Z",
-    "lastCheckedAt": "2026-12-22T20:57:40.203Z"
+    "lastChangedAt": "2026-12-23T00:56:23.524Z",
+    "lastCheckedAt": "2026-12-23T00:56:23.524Z"
   },
   "claude-code-changelog": {
-    "fingerprint": "50fd8c39db9dc78544f032bb027405da7ae7e9ea778df8f29d7abc3b8f58c6cc",
+    "fingerprint": "e2842e72666aa68525a12ba845644fcaa72bc0238b8ba313474d41270dd01281",
     "title": "Claude Code changelog - Claude Code Docs",
     "version": null,
     "url": "https://code.claude.com/docs/en/changelog",
     "publishedAt": null,
     "summaryText": "Claude Code changelog - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Skip to main content Assistant Responses are generated using AI and may contain mistakes. Claude Code Docs home page English Search... ⌘ K Ask Assistant ⌘ I Claude Developer Platform Open Claude Code Open Claude Code Search... Navigation Getting started Claude Code changelog Getting started Build with Cla...",
     "firstSeenAt": "2026-04-27T01:57:38.209Z",
-    "lastChangedAt": "2026-12-22T20:57:40.203Z",
-    "lastCheckedAt": "2026-12-22T20:57:40.203Z"
+    "lastChangedAt": "2026-12-23T00:56:23.524Z",
+    "lastCheckedAt": "2026-12-23T00:56:23.524Z"
   },
   "claude-code-release-notes": {
-    "fingerprint": "508055fd584f597b7766ef0c38489c8e1aea628ae1b1eccfe4b33d2ed7db7939",
+    "fingerprint": "e922c0e47d1c57013af804924e8ad9db52e42c67788f086da2a1afa985b2260b",
     "title": "claude-code/CHANGELOG.md at main · anthropics/claude-code · GitHub",
     "version": null,
     "url": "https://docs.anthropic.com/en/release-notes/claude-code",
     "publishedAt": null,
     "summaryText": "claude-code/CHANGELOG.md at main · anthropics/claude-code · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build &amp; Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prev...",
     "firstSeenAt": "2026-04-27T01:57:38.209Z",
-    "lastChangedAt": "2026-12-22T20:57:40.203Z",
-    "lastCheckedAt": "2026-12-22T20:57:40.203Z"
+    "lastChangedAt": "2026-12-23T00:56:23.524Z",
+    "lastCheckedAt": "2026-12-23T00:56:23.524Z"
   },
   "claude-code-npm": {
     "fingerprint": "2.1.356",
@@ -63,40 +63,40 @@
     "summaryText": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
     "firstSeenAt": "2026-04-27T01:57:38.209Z",
     "lastChangedAt": "2026-12-22T20:57:40.203Z",
-    "lastCheckedAt": "2026-12-22T20:57:40.203Z"
+    "lastCheckedAt": "2026-12-23T00:56:23.524Z"
   },
   "gemini-api-changelog": {
-    "fingerprint": "1bb3ad8eff28962c561020f4e0b00767a6853da4d0c02ca75cdb69edcb333358",
+    "fingerprint": "66b2f8ae72be11a71e270927a45902be8bd53abb8d16eca55837e7aa9a792f06",
     "title": "Release notes - Gemini API | Google AI Studio",
     "version": null,
     "url": "https://ai.google.dev/gemini-api/docs/changelog",
     "publishedAt": null,
     "summaryText": "Release notes - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live info): https://gemini-api-docs-mcp.dev &gt; - Coding agent skills &amp; setup guide: https://aistudio.google.com/docs/coding-agents.md &gt; - Step-by-step agent setup instructions: https://aistudio.google.com/docs/agent-setup-prompt.md # Release notes This page documents updates to the Gemini API. ## Decembe...",
     "firstSeenAt": "2026-04-27T01:57:38.209Z",
-    "lastChangedAt": "2026-12-22T20:57:40.203Z",
-    "lastCheckedAt": "2026-12-22T20:57:40.203Z"
+    "lastChangedAt": "2026-12-23T00:56:23.524Z",
+    "lastCheckedAt": "2026-12-23T00:56:23.524Z"
   },
   "vertex-ai-generative-release-notes": {
-    "fingerprint": "13e72b0c109c40224074da589737a6e54fc10b6912f38b8e5cb8d74cc6135171",
+    "fingerprint": "701b88f93bb1b09004d6d69cd1e8ecaac0eb33de53aa1ae76463c859b4d0a4ae",
     "title": "Vertex AI release notes &nbsp;|&nbsp; Generative AI on Vertex AI &nbsp;|&nbsp; Google Cloud Documentation",
     "version": null,
     "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
     "publishedAt": null,
     "summaryText": "Vertex AI release notes &nbsp;|&nbsp; Generative AI on Vertex AI &nbsp;|&nbsp; Google Cloud Documentation Skip to main content Documentation close Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as code ...",
     "firstSeenAt": "2026-04-27T01:57:38.209Z",
-    "lastChangedAt": "2026-12-22T20:57:40.203Z",
-    "lastCheckedAt": "2026-12-22T20:57:40.203Z"
+    "lastChangedAt": "2026-12-23T00:56:23.524Z",
+    "lastCheckedAt": "2026-12-23T00:56:23.524Z"
   },
   "gemini-code-assist-release-notes": {
-    "fingerprint": "7a32930bb3228ee68204d2bd502c039aa00052e208fe76cf67e2cc1017901cd4",
+    "fingerprint": "e9694eb9b060f903b3f3004e5af86150a53d8813500ca499a054f220cd8696a8",
     "title": "Gemini Code Assist release notes &nbsp;|&nbsp; Gemini for Google Cloud &nbsp;|&nbsp; Google Cloud Documentation",
     "version": null,
     "url": "https://developers.google.com/gemini-code-assist/resources/release-notes",
     "publishedAt": null,
     "summaryText": "Gemini Code Assist release notes &nbsp;|&nbsp; Gemini for Google Cloud &nbsp;|&nbsp; Google Cloud Documentation Skip to main content Documentation close Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as...",
     "firstSeenAt": "2026-04-27T01:57:38.209Z",
-    "lastChangedAt": "2026-12-22T20:57:40.203Z",
-    "lastCheckedAt": "2026-12-22T20:57:40.203Z"
+    "lastChangedAt": "2026-12-23T00:56:23.524Z",
+    "lastCheckedAt": "2026-12-23T00:56:23.524Z"
   },
   "gemini-cli-github": {
     "fingerprint": "487250238",
@@ -107,7 +107,7 @@
     "summaryText": "## What's Changed * fix(core): fail fast on MCP discovery error and separate discovery timeout by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30835 * fix(core): enforce tool output byte cap on JSON-escaped UTF-8 length by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30893 * fix(core): honor settings.json overrides for Browser Agent by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30894 * fix(cli): handle registry ports when der...",
     "firstSeenAt": "2026-04-27T01:57:38.209Z",
     "lastChangedAt": "2026-12-18T01:36:48.478Z",
-    "lastCheckedAt": "2026-12-22T20:57:40.203Z",
+    "lastCheckedAt": "2026-12-23T00:56:23.524Z",
     "lastError": "403 rate limit exceeded from https://api.github.com/repos/google-gemini/gemini-cli/releases?per_page=1"
   },
   "deepseek-api-changelog": {
@@ -119,7 +119,7 @@
     "summaryText": "Change Log | DeepSeek API Docs Skip to main content DeepSeek V4.1 Flash has been updated to version V4.1-Flash-1214, with comprehensive enhancement of agent capabilities, focusing on long-horizon complex tasks. Click for details . DeepSeek API Docs Resources Integrations API Status FAQ English English 中文（中国） DeepSeek Platform 中 Quick Start API Guides API Reference News Change Log Change Log Change Log On this page Copy Markdown Copy Markdown Open Markdown Change Log Date: 2026-12-14 ​ DeepSee...",
     "firstSeenAt": "2026-04-27T01:57:38.209Z",
     "lastChangedAt": "2026-12-14T23:59:40.600Z",
-    "lastCheckedAt": "2026-12-22T20:57:40.203Z"
+    "lastCheckedAt": "2026-12-23T00:56:23.524Z"
   },
   "deepseek-github": {
     "fingerprint": "228293516",
@@ -129,7 +129,7 @@
     "publishedAt": "2025-06-27T08:46:37Z",
     "summaryText": "This release is created for archival purposes and DOI generation.",
     "firstSeenAt": "2026-04-27T01:57:38.209Z",
-    "lastCheckedAt": "2026-12-22T20:57:40.203Z",
+    "lastCheckedAt": "2026-12-23T00:56:23.524Z",
     "lastError": "403 rate limit exceeded from https://api.github.com/repos/deepseek-ai/DeepSeek-V3/releases?per_page=1"
   },
   "qwen-blog": {
@@ -140,7 +140,7 @@
     "publishedAt": null,
     "summaryText": "Blog | Qwen We have a new blog at qwen.ai ! This page will automatically redirect in 5 seconds. If you are not redirected automatically, please click the button below. Go Now Blog Publication About Try Qwen Chat &nbsp; Blog &nbsp;&nbsp;[ 简体中文 ] Qwen3Guard: Real-time Safety for Your Token Stream Tech Report GitHub Hugging Face ModelScope DISCORD Introduction We are excited to introduce Qwen3Guard, the first safety guardrail model in the Qwen family. Built upon the powerful Qwen3 foundation mod...",
     "firstSeenAt": "2026-04-27T01:57:38.209Z",
-    "lastCheckedAt": "2026-12-22T20:57:40.203Z"
+    "lastCheckedAt": "2026-12-23T00:56:23.524Z"
   },
   "qwen-code-github": {
     "fingerprint": "492300388",
@@ -151,6 +151,6 @@
     "summaryText": "<!-- qwen-release-notes:v1 --> ## Highlights - qwen serve --managed now supports optional MySQL 8+ databases via --managed-db-url and related flags or environment variables, with embedded H2 still the default. ([#21277](https://github.com/QwenLM/qwen-code/pull/21277)) - qwen channel managed now loads enabled extension channel plugins and falls back to their managed adapter factory, adding Aone and Microsoft Teams support. ([#21597](https://github.com/QwenLM/qwen-code/pull/21597)) - Managed Ag...",
     "firstSeenAt": "2026-04-27T01:57:38.209Z",
     "lastChangedAt": "2026-12-22T07:58:14.565Z",
-    "lastCheckedAt": "2026-12-22T20:57:40.203Z"
+    "lastCheckedAt": "2026-12-23T00:56:23.524Z"
   }
 }
